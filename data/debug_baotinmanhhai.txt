@@ -1,13 +1,13 @@
 === BANG (13 dong) ===
-Kim Gia Bảo Gift 24K | 99.99 | -120.000 | 
-Kim Gia Bảo 24K | 99.99 | -120.000 | 
-Tiểu Kim Cát 24K | 99.99 | -12.000 | 
+Kim Gia Bảo Gift 24K | 99.99 | -100.000 | 
+Kim Gia Bảo 24K | 99.99 | -100.000 | 
+Tiểu Kim Cát 24K | 99.99 | -10.000 | 
 Trang sức - Nhẫn tròn BTMH | 99.99 |  | 
-Vàng trang sức 24K (999.9) | 99.99 | -120.000 | 
-Vàng trang sức 24K 999 | 99.9 | -120.000 | 
+Vàng trang sức 24K (999.9) | 99.99 | -100.000 | 
+Vàng trang sức 24K 999 | 99.9 | -100.000 | 
 Vàng nguyên liệu (999.9) | 99.99 |  | 
 Vàng nguyên liệu (999) | 99.9 |  | 
-Vàng miếng SJC (Cty CP BTMH) | 99.99 | +60.000 | 
+Vàng miếng SJC (Cty CP BTMH) | 99.99 | +110.000 | 
 Ngân Gia Bảo - Tứ Quý (ĐVT: lượng) | 99.9 | +69.000 | 
 Ngân Gia Bảo - Bạc thỏi 5 lượng, 10 lượng (ĐVT: lượng) | 99.9 | +61.000 | 
 Bạc thỏi 1 kg (ĐVT: kg) | 99.9 | +1.627.000 | 
@@ -42,33 +42,33 @@ Biến động (VNĐ)
 Biểu đồ
 Kim Gia Bảo Gift 24K
 99.99
-13.450
-13.950
--120.000
+13.470
+13.970
+-100.000
 Kim Gia Bảo 24K
 99.99
-12.950
-13.450
--120.000
+12.970
+13.470
+-100.000
 Tiểu Kim Cát 24K
 99.99
-1.295
-1.345
--12.000
+1.297
+1.347
+-10.000
 Trang sức - Nhẫn tròn BTMH
 99.99
-12.900
+12.920
  
 Vàng trang sức 24K (999.9)
 99.99
-12.850
-13.350
--120.000
+12.870
+13.370
+-100.000
 Vàng trang sức 24K 999
 99.9
-12.840
-13.340
--120.000
+12.860
+13.360
+-100.000
 Vàng nguyên liệu (999.9)
 99.99
 11.700
@@ -79,10 +79,10 @@ Vàng nguyên liệu (999)
  
 Vàng miếng SJC (Cty CP BTMH)
 99.99
-13.100
-13.550
-+60.000
-(Cập nhật lúc 2026-12-03 10:23:34.0)
+13.200
+13.600
++110.000
+(Cập nhật lúc 2026-12-03 16:12:28.0)
 Đơn vị tính (ĐVT): chỉ
 Trực tiếp
 Giá bạc hôm nay
