@@ -1,6 +1,6 @@
 === BANG (21 dong) ===
 Loại vàng | ĐVT: 1.000đ/Chỉ | Giá mua | Giá bán
-Vàng miếng SJC 999.9 | 13.400 | 13.800
+Vàng miếng SJC 999.9 | 13.300 | 13.700
 Nhẫn Trơn PNJ 999.9 | 12.900 | 13.360
 Vàng Kim Bảo 999.9 | 12.900 | 13.360
 Vàng Phúc Lộc Tài 999.9 | 12.900 | 13.360
@@ -36,13 +36,13 @@ Trẻ em
 Tìm kiếm nhanh
 Giá Vàng PNJ, SJC Mới Nhất Hôm Nay
 
-Cập nhật ngày: 07/12/2026 07:52:07
+Cập nhật ngày: 07/12/2026 13:09:09
 
 Khu vực
 Hồ Chí Minh
 Khu vực
 Loại vàng | ĐVT: 1.000đ/Chỉ	Giá mua	Giá bán
-Vàng miếng SJC 999.9	13.400	13.800
+Vàng miếng SJC 999.9	13.300	13.700
 Nhẫn Trơn PNJ 999.9	12.900	13.360
 Vàng Kim Bảo 999.9	12.900	13.360
 Vàng Phúc Lộc Tài 999.9	12.900	13.360
