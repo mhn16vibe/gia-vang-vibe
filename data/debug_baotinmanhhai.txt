@@ -1,16 +1,16 @@
 === BANG (13 dong) ===
-Kim Gia Bảo Gift 24K | 99.99 | -100.000 | 
-Kim Gia Bảo 24K | 99.99 | -100.000 | 
-Tiểu Kim Cát 24K | 99.99 | -10.000 | 
+Kim Gia Bảo Gift 24K | 99.99 | 0 | 
+Kim Gia Bảo 24K | 99.99 | 0 | 
+Tiểu Kim Cát 24K | 99.99 | 0 | 
 Trang sức - Nhẫn tròn BTMH | 99.99 |  | 
-Vàng trang sức 24K (999.9) | 99.99 | -100.000 | 
-Vàng trang sức 24K 999 | 99.9 | -100.000 | 
+Vàng trang sức 24K (999.9) | 99.99 | 0 | 
+Vàng trang sức 24K 999 | 99.9 | 0 | 
 Vàng nguyên liệu (999.9) | 99.99 |  | 
 Vàng nguyên liệu (999) | 99.9 |  | 
-Vàng miếng SJC (Cty CP BTMH) | 99.99 | -50.000 | 
-Ngân Gia Bảo - Tứ Quý (ĐVT: lượng) | 99.9 | -33.000 | 
-Ngân Gia Bảo - Bạc thỏi 5 lượng, 10 lượng (ĐVT: lượng) | 99.9 | -29.000 | 
-Bạc thỏi 1 kg (ĐVT: kg) | 99.9 | -773.000 | 
+Vàng miếng SJC (Cty CP BTMH) | 99.99 | 0 | 
+Ngân Gia Bảo - Tứ Quý (ĐVT: lượng) | 99.9 | +6.000 | 
+Ngân Gia Bảo - Bạc thỏi 5 lượng, 10 lượng (ĐVT: lượng) | 99.9 | +5.000 | 
+Bạc thỏi 1 kg (ĐVT: kg) | 99.9 | +133.000 | 
 Bạc nguyên liệu (ĐVT: lượng) | 99.9 |  | 
 
 === CHU TREN TRANG ===
@@ -44,17 +44,17 @@ Kim Gia Bảo Gift 24K
 99.99
 13.600
 14.000
--100.000
+0
 Kim Gia Bảo 24K
 99.99
 13.100
 13.500
--100.000
+0
 Tiểu Kim Cát 24K
 99.99
 1.310
 1.350
--10.000
+0
 Trang sức - Nhẫn tròn BTMH
 99.99
 13.000
@@ -63,12 +63,12 @@ Vàng trang sức 24K (999.9)
 99.99
 12.900
 13.400
--100.000
+0
 Vàng trang sức 24K 999
 99.9
 12.890
 13.390
--100.000
+0
 Vàng nguyên liệu (999.9)
 99.99
 11.850
@@ -81,8 +81,8 @@ Vàng miếng SJC (Cty CP BTMH)
 99.99
 13.150
 13.550
--50.000
-(Cập nhật lúc 2026-12-14 15:34:36.0)
+0
+(Cập nhật lúc 2026-12-15 11:21:51.0)
 Đơn vị tính (ĐVT): chỉ
 Trực tiếp
 Giá bạc hôm nay
@@ -98,24 +98,24 @@ Biến động (VNĐ)
 Biểu đồ
 Ngân Gia Bảo - Tứ Quý (ĐVT: lượng)
 99.9
-1.526
-1.795
--33.000
+1.531
+1.801
++6.000
 Ngân Gia Bảo - Bạc thỏi 5 lượng, 10 lượng (ĐVT: lượng)
 99.9
-1.526
-1.573
--29.000
+1.531
+1.578
++5.000
 Bạc thỏi 1 kg (ĐVT: kg)
 99.9
-40.694
-41.947
--773.000
+40.827
+42.080
++133.000
 Bạc nguyên liệu (ĐVT: lượng)
 99.9
 1.100
  
-(Cập nhật lúc 2026-12-14 19:31:58.0)
+(Cập nhật lúc 2026-12-15 11:05:25.0)
 ​
 
 CÔNG TY CỔ PHẦN VÀNG BẠC ĐÁ QUÝ BẢO TÍN MẠNH HẢI
