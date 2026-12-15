@@ -1,25 +1,28 @@
 === BANG (13 dong) ===
-Kim Gia Bảo Gift 24K | 99.99 | 0 | 
-Kim Gia Bảo 24K | 99.99 | 0 | 
-Tiểu Kim Cát 24K | 99.99 | 0 | 
-Trang sức - Nhẫn tròn BTMH | 99.99 |  | 
-Vàng trang sức 24K (999.9) | 99.99 | 0 | 
-Vàng trang sức 24K 999 | 99.9 | 0 | 
-Vàng nguyên liệu (999.9) | 99.99 |  | 
-Vàng nguyên liệu (999) | 99.9 |  | 
-Vàng miếng SJC (Cty CP BTMH) | 99.99 | 0 | 
-Ngân Gia Bảo - Tứ Quý (ĐVT: lượng) | 99.9 | +6.000 | 
-Ngân Gia Bảo - Bạc thỏi 5 lượng, 10 lượng (ĐVT: lượng) | 99.9 | +5.000 | 
-Bạc thỏi 1 kg (ĐVT: kg) | 99.9 | +133.000 | 
-Bạc nguyên liệu (ĐVT: lượng) | 99.9 |  | 
+Kim Gia Bảo Gift 24K | 99.99 | 13.600 | 14.000 | 0 | 
+Kim Gia Bảo 24K | 99.99 | 13.100 | 13.500 | 0 | 
+Tiểu Kim Cát 24K | 99.99 | 1.310 | 1.350 | 0 | 
+Trang sức - Nhẫn tròn BTMH | 99.99 | 13.000 | - |  | 
+Vàng trang sức 24K (999.9) | 99.99 | 12.900 | 13.400 | 0 | 
+Vàng trang sức 24K 999 | 99.9 | 12.890 | 13.390 | 0 | 
+Vàng nguyên liệu (999.9) | 99.99 | 11.850 | - |  | 
+Vàng nguyên liệu (999) | 99.9 | 11.800 | - |  | 
+Vàng miếng SJC (Cty CP BTMH) | 99.99 | 13.150 | 13.550 | 0 | 
+Ngân Gia Bảo - Tứ Quý (ĐVT: lượng) | 99.9 | 1.537 | 1.808 | 0 | 
+Ngân Gia Bảo - Bạc thỏi 5 lượng, 10 lượng (ĐVT: lượng) | 99.9 | 1.537 | 1.585 | 0 | 
+Bạc thỏi 1 kg (ĐVT: kg) | 99.9 | 40.987 | 42.267 | 0 | 
+Bạc nguyên liệu (ĐVT: lượng) | 99.9 | 1.100 | - |  | 
 
 === CHU TREN TRANG ===
 Về chúng tôi
 Nhà đầu tư
 Cửa hàng
+
+*KHAI TRƯƠNG TƯNG BỪNG TẶNG CHARM GOLD BEAR CHO MỌI ĐƠN HÀNG*
+
 Chưa có sản phẩm
 1800.2209
-Bảng giá vàng/ bạc
+Bảng giá vàng/bạc
 Kim Gia Bảo Gift
 Sản phẩm tích lũy
 Trang sức
@@ -28,7 +31,7 @@ Tin tức & Kiến thức
 Trang chủ
 /
 Bảng Giá Vàng 999.9, Vàng SJC, Giá vàng thế giới hôm nay | BTMH
-Trực tiếp
+TRỰC TIẾP
 Giá vàng hôm nay
 
 Theo dõi giá vàng hôm nay tại Bảo Tín Mạnh Hải, biểu đồ xu hướng và tin tức thị trường mới nhất
@@ -58,7 +61,7 @@ Tiểu Kim Cát 24K
 Trang sức - Nhẫn tròn BTMH
 99.99
 13.000
- 
+-
 Vàng trang sức 24K (999.9)
 99.99
 12.900
@@ -72,19 +75,19 @@ Vàng trang sức 24K 999
 Vàng nguyên liệu (999.9)
 99.99
 11.850
- 
+-
 Vàng nguyên liệu (999)
 99.9
 11.800
- 
+-
 Vàng miếng SJC (Cty CP BTMH)
 99.99
 13.150
 13.550
 0
-(Cập nhật lúc 2026-12-15 11:21:51.0)
+(Cập nhật lúc 18:06 15/12/2026)
 Đơn vị tính (ĐVT): chỉ
-Trực tiếp
+TRỰC TIẾP
 Giá bạc hôm nay
 
 Theo dõi giá bạc hôm nay tại Bảo Tín Mạnh Hải, biểu đồ xu hướng và tin tức thị trường mới nhất
@@ -98,39 +101,56 @@ Biến động (VNĐ)
 Biểu đồ
 Ngân Gia Bảo - Tứ Quý (ĐVT: lượng)
 99.9
-1.531
-1.801
-+6.000
+1.537
+1.808
+0
 Ngân Gia Bảo - Bạc thỏi 5 lượng, 10 lượng (ĐVT: lượng)
 99.9
-1.531
-1.578
-+5.000
+1.537
+1.585
+0
 Bạc thỏi 1 kg (ĐVT: kg)
 99.9
-40.827
-42.080
-+133.000
+40.987
+42.267
+0
 Bạc nguyên liệu (ĐVT: lượng)
 99.9
 1.100
- 
-(Cập nhật lúc 2026-12-15 11:05:25.0)
-​
+-
+(Cập nhật lúc 19:50 15/12/2026)
+Tin tức thị trường vàng
+XEM TẤT CẢ
+Tin tức thị trường
+15/12/2026
+Giá vàng 8K hôm nay (16/12/2026): Bảng giá chi tiết & Tư vấn chọn mua an toàn
+Tin tức thị trường
+15/12/2026
+Giá vàng 89 hôm nay (16/12/2026): Bảng giá chi tiết & Tư vấn chọn mua an toàn
+Tin tức thị trường
+15/12/2026
+Giá vàng 8888 hôm nay (16/12/2026): Bảng giá chi tiết & Tư vấn chọn mua an toàn
+Tin tức thị trường
+15/12/2026
+Giá vàng 810 hôm nay (16/12/2026): Bảng giá chi tiết & Cẩm nang chọn mua trang sức đẳng cấp
+Tin tức thị trường
+15/12/2026
+Giá vàng 680 hôm nay (16/12/2026): Bảng giá chi tiết & Cẩm nang chọn mua trang sức thông minh
 
-CÔNG TY CỔ PHẦN VÀNG BẠC ĐÁ QUÝ BẢO TÍN MẠNH HẢI
+CÔNG TY CỔ PHẦN VÀNG BẠC ĐÁ QUÝ
+BẢO TÍN MẠNH HẢI
 
 Số 6A-8 phố Hoàng Cầu, Phường Ô Chợ Dừa, Thành phố Hà Nội, Việt Nam
 
-MSDN: 0110450347, do Sở kế hoạch và Đầu tư thành phố Hà Nội cấp ngày 14/08/2023. Người đại diện theo pháp luật: (Ông) Vũ Hùng Sơn, (Bà) Nguyễn Thị Hồng
+MSDN: 0110450347, do Sở kế hoạch và Đầu tư thành phố Hà Nội cấp ngày 14/08/2023.
 
-1800.2209
-cskh@baotinmanhhai.vn
-Sản Phẩm
+Người đại diện theo pháp luật: (Ông) Vũ Hùng Sơn, (Bà) Nguyễn Thị Hồng
+
+SẢN PHẨM
 Kim Gia Bảo Gift
 Sản phẩm tích lũy
 Trang sức
-Hỗ Trợ
+HỖ TRỢ
 Giới thiệu
 Liên hệ
 Hệ thống cửa hàng
@@ -140,7 +160,7 @@ Hướng dẫn đo size trang sức
 Hướng dẫn mua hàng và thanh toán
 Phương thức tiếp nhận và giải quyết phản ánh, yêu cầu và khiếu nại
 Yêu cầu quyền chủ thể dữ liệu
-Chính sách
+CHÍNH SÁCH
 Chính sách thanh toán
 Chính sách giá
 Chính sách giao hàng
@@ -150,12 +170,15 @@ Chính sách bảo mật và bảo vệ dữ liệu cá nhân
 Điều kiện hoặc hạn chế trong việc bán hàng hóa
 Quyền và Nghĩa vụ của các bên
 TỔNG HỢP CÁC CHÍNH SÁCH
-Chứng nhận
-Phương thức thanh toán
-Kết nối với chúng tôi
 
 Copyright © 2026 BẢO TÍN MẠNH HẢI
 
+LIÊN HỆ VỚI CHÚNG TÔI
+1800.2209
+cskh@baotinmanhhai.vn
+KẾT NỐI VỚI CHÚNG TÔI
+PHƯƠNG THỨC THANH TOÁN
+CHỨNG NHẬN BỞI
 CHẤP NHẬN COOKIE GIÚP BẠN CÓ TRẢI NGHIỆM TỐT NHẤT
 
 Trang web này sử dụng cookie để kích hoạt chức năng thiết yếu; cũng như phân tích, cá nhân hóa, quảng cáo và chức năng khác. Bạn có thể chọn loại cookie mà bạn muốn chấp nhận.
