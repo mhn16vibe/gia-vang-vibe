@@ -7,10 +7,10 @@ Vàng trang sức 24K (999.9) | 99.99 | 12.850 | 13.350 | 0 |
 Vàng trang sức 24K 999 | 99.9 | 12.840 | 13.340 | 0 | 
 Vàng nguyên liệu (999.9) | 99.99 | 11.800 | - |  | 
 Vàng nguyên liệu (999) | 99.9 | 11.750 | - |  | 
-Vàng miếng SJC (Cty CP BTMH) | 99.99 | 13.150 | 13.550 | -50.000 | 
-Ngân Gia Bảo - Tứ Quý (ĐVT: lượng) | 99.9 | 1.544 | 1.816 | +17.000 | 
-Ngân Gia Bảo - Bạc thỏi 5 lượng, 10 lượng (ĐVT: lượng) | 99.9 | 1.544 | 1.592 | +16.000 | 
-Bạc thỏi 1 kg (ĐVT: kg) | 99.9 | 41.174 | 42.454 | +427.000 | 
+Vàng miếng SJC (Cty CP BTMH) | 99.99 | 13.150 | 13.550 | 0 | 
+Ngân Gia Bảo - Tứ Quý (ĐVT: lượng) | 99.9 | 1.544 | 1.816 | 0 | 
+Ngân Gia Bảo - Bạc thỏi 5 lượng, 10 lượng (ĐVT: lượng) | 99.9 | 1.544 | 1.592 | 0 | 
+Bạc thỏi 1 kg (ĐVT: kg) | 99.9 | 41.174 | 42.454 | 0 | 
 Bạc nguyên liệu (ĐVT: lượng) | 99.9 | 1.100 | - |  | 
 
 === CHU TREN TRANG ===
@@ -84,7 +84,7 @@ Vàng miếng SJC (Cty CP BTMH)
 99.99
 13.150
 13.550
--50.000
+0
 (Cập nhật lúc 11:42 19/12/2026)
 Đơn vị tính (ĐVT): chỉ
 TRỰC TIẾP
@@ -103,17 +103,17 @@ Ngân Gia Bảo - Tứ Quý (ĐVT: lượng)
 99.9
 1.544
 1.816
-+17.000
+0
 Ngân Gia Bảo - Bạc thỏi 5 lượng, 10 lượng (ĐVT: lượng)
 99.9
 1.544
 1.592
-+16.000
+0
 Bạc thỏi 1 kg (ĐVT: kg)
 99.9
 41.174
 42.454
-+427.000
+0
 Bạc nguyên liệu (ĐVT: lượng)
 99.9
 1.100
