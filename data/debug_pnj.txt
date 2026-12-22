@@ -18,8 +18,8 @@ Vàng 585 (14K) | 6.839 | 7.459
 Vàng 416 (10K) | 4.684 | 5.304
 Vàng 375 (9K) | 4.161 | 4.781
 Vàng 333 (8K) | 3.626 | 4.246
-Vàng nguyên liệu mua ngoài 99.99 (*) | 11.800 | 
-Vàng nguyên liệu mua ngoài 99 (*) | 11.508 | 
+Vàng nguyên liệu mua ngoài 99.99 (*) | 11.750 | 
+Vàng nguyên liệu mua ngoài 99 (*) | 11.458 | 
 
 === CHU TREN TRANG ===
 Câu Chuyện PNJ
@@ -36,7 +36,7 @@ Trẻ em
 Tìm kiếm nhanh
 Giá Vàng PNJ, SJC Mới Nhất Hôm Nay
 
-Cập nhật ngày: 22/12/2026 13:44:35
+Cập nhật ngày: 22/12/2026 16:16:37
 
 Khu vực
 Hồ Chí Minh
@@ -60,8 +60,8 @@ Vàng 585 (14K)	6.839	7.459
 Vàng 416 (10K)	4.684	5.304
 Vàng 375 (9K)	4.161	4.781
 Vàng 333 (8K)	3.626	4.246
-Vàng nguyên liệu mua ngoài 99.99 (*)	11.800	
-Vàng nguyên liệu mua ngoài 99 (*)	11.508	
+Vàng nguyên liệu mua ngoài 99.99 (*)	11.750	
+Vàng nguyên liệu mua ngoài 99 (*)	11.458	
 (*) Áp dụng cho các trang sức ngoài PNJ. Áp dụng cho các Cửa hàng có thu mua nguyên liệu theo nhu cầu của PNJ. Giá mua vào của các tuổi vàng khác được quy đổi theo tỷ lệ từ tuổi vàng 99.99 (liên hệ tư vấn viên để được tư vấn thêm)
 © 2017 Công Ty Cổ Phần Vàng Bạc Đá Quý Phú Nhuận
 170E Phan Đăng Lưu, Phường Đức Nhuận, TP.Hồ Chí Minh
