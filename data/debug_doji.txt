@@ -1,11 +1,11 @@
 === BANG (19 dong) ===
 STT | SẢN PHẨM | GIÁ
-1 | VÀNG | 3,553.485
-2 | BẠC | 41.240
+1 | VÀNG | 3,525.823
+2 | BẠC | 40.555
 STT | SẢN PHẨM | MUA VÀO | BÁN RA
-1 | BẠC DOJI 99.9 - 1 LƯỢNG | 1,526 | 1,596
-2 | BẠC DOJI 99.9 - 5 LƯỢNG | 7,630 | 7,980
-3 | BẠC 999 (MIẾNG - THANH - THỎI) | 1,486 | 1,566
+1 | BẠC DOJI 99.9 - 1 LƯỢNG | 1,501 | 1,571
+2 | BẠC DOJI 99.9 - 5 LƯỢNG | 7,505 | 7,855
+3 | BẠC 999 (MIẾNG - THANH - THỎI) | 1,461 | 1,541
 STT | SẢN PHẨM | MUA VÀO | BÁN RA
 1 | VÀNG MIẾNG SJC | 12,920 | 13,320
 2 | KIM TT/AVPL | 12,850 | 13,300
@@ -26,10 +26,10 @@ Hệ thống tập đoàn
 Tin tức – Sự kiện
 Liên hệ
 BẢNG GIÁ THẾ GIỚI
-Cập nhật 15:59 ngày 30/12/2026
+Cập nhật 23:21 ngày 30/12/2026
 STT	SẢN PHẨM	GIÁ
-1	VÀNG	3,553.485
-2	BẠC	41.240
+1	VÀNG	3,525.823
+2	BẠC	40.555
 Đơn vị: USD/oz
 BIỂU ĐỒ GIÁ VÀNG
 Ngày
@@ -42,14 +42,14 @@ Tuần
 Tháng
 Năm
 BẢNG GIÁ BẠC DOJI
-Cập nhật 15:59 ngày 30/12/2026
+Cập nhật 23:21 ngày 30/12/2026
 STT	SẢN PHẨM	MUA VÀO	BÁN RA
-1	BẠC DOJI 99.9 - 1 LƯỢNG	1,526	1,596
-2	BẠC DOJI 99.9 - 5 LƯỢNG	7,630	7,980
-3	BẠC 999 (MIẾNG - THANH - THỎI)	1,486	1,566
+1	BẠC DOJI 99.9 - 1 LƯỢNG	1,501	1,571
+2	BẠC DOJI 99.9 - 5 LƯỢNG	7,505	7,855
+3	BẠC 999 (MIẾNG - THANH - THỎI)	1,461	1,541
 Đơn vị: Nghìn VND/lượng
 BẢNG GIÁ VÀNG DOJI
-Cập nhật 15:59 ngày 30/12/2026
+Cập nhật 23:21 ngày 30/12/2026
 STT	SẢN PHẨM	MUA VÀO	BÁN RA
 1	VÀNG MIẾNG SJC	12,920	13,320
 2	KIM TT/AVPL	12,850	13,300

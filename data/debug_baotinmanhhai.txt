@@ -8,9 +8,9 @@ Vàng trang sức 24K 999 | 99.9 | 12.740 | 13.240 | -70.000 |
 Vàng nguyên liệu (999.9) | 99.99 | 11.600 | - |  | 
 Vàng nguyên liệu (999) | 99.9 | 11.550 | - |  | 
 Vàng miếng SJC (Cty CP BTMH) | 99.99 | 12.920 | 13.320 | -120.000 | 
-Ngân Gia Bảo - Tứ Quý (ĐVT: lượng) | 99.9 | 1.495 | 1.759 | -40.000 | 
-Ngân Gia Bảo - Bạc thỏi 5 lượng, 10 lượng (ĐVT: lượng) | 99.9 | 1.495 | 1.541 | -35.000 | 
-Bạc thỏi 1 kg (ĐVT: kg) | 99.9 | 39.867 | 41.094 | -933.000 | 
+Ngân Gia Bảo - Tứ Quý (ĐVT: lượng) | 99.9 | 1.482 | 1.744 | -55.000 | 
+Ngân Gia Bảo - Bạc thỏi 5 lượng, 10 lượng (ĐVT: lượng) | 99.9 | 1.482 | 1.528 | -48.000 | 
+Bạc thỏi 1 kg (ĐVT: kg) | 99.9 | 39.520 | 40.747 | -1.280.000 | 
 Bạc nguyên liệu (ĐVT: lượng) | 99.9 | 1.100 | - |  | 
 
 === CHU TREN TRANG ===
@@ -101,26 +101,29 @@ Biến động (VNĐ)
 Biểu đồ
 Ngân Gia Bảo - Tứ Quý (ĐVT: lượng)
 99.9
-1.495
-1.759
--40.000
+1.482
+1.744
+-55.000
 Ngân Gia Bảo - Bạc thỏi 5 lượng, 10 lượng (ĐVT: lượng)
 99.9
-1.495
-1.541
--35.000
+1.482
+1.528
+-48.000
 Bạc thỏi 1 kg (ĐVT: kg)
 99.9
-39.867
-41.094
--933.000
+39.520
+40.747
+-1.280.000
 Bạc nguyên liệu (ĐVT: lượng)
 99.9
 1.100
 -
-(Cập nhật lúc 15:27 30/12/2026)
+(Cập nhật lúc 18:22 30/12/2026)
 Tin tức thị trường vàng
 XEM TẤT CẢ
+Tin tức thị trường
+30/12/2026
+NGÔI NHÀ VÀNG BẢO TÍN MẠNH HẢI GIỚI THIỆU BỘ SƯU TẬP GIỚI HẠN, QUÝ GIÁ NHẤT TẾT 2027
 Tin tức thị trường
 28/12/2026
 Giá vàng 8K hôm nay (29/12/2026): Bảng giá chi tiết & Tư vấn chọn mua an toàn
@@ -133,9 +136,6 @@ Giá vàng 8888 hôm nay (29/12/2026): Bảng giá chi tiết & Tư vấn chọn
 Tin tức thị trường
 28/12/2026
 Giá vàng 810 hôm nay (29/12/2026): Bảng giá chi tiết & Cẩm nang chọn mua trang sức đẳng cấp
-Tin tức thị trường
-28/12/2026
-Giá vàng 680 hôm nay (29/12/2026): Bảng giá chi tiết & Cẩm nang chọn mua trang sức thông minh
 
 CÔNG TY CỔ PHẦN VÀNG BẠC ĐÁ QUÝ
 BẢO TÍN MẠNH HẢI
