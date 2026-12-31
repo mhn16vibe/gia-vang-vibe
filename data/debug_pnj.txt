@@ -1,25 +1,25 @@
 === BANG (21 dong) ===
 Loại vàng | ĐVT: 1.000đ/Chỉ | Giá mua | Giá bán
-Vàng miếng SJC 999.9 | 12.920 | 13.320
-Nhẫn Trơn PNJ 999.9 | 12.500 | 12.950
-Vàng Kim Bảo 999.9 | 12.500 | 12.950
-Vàng Phúc Lộc Tài 999.9 | 12.500 | 12.950
-Vàng PNJ - Phượng Hoàng | 12.500 | 12.950
-Vàng nữ trang 999.9 | 12.250 | 12.700
-Vàng nữ trang 999 | 12.237 | 12.687
-Vàng nữ trang 9920 | 11.978 | 12.598
-Vàng nữ trang 99 | 11.953 | 12.573
-Vàng 916 (22K) | 11.013 | 11.633
-Vàng 750 (18K) | 8.905 | 9.525
-Vàng 680 (16.3K) | 8.016 | 8.636
-Vàng 650 (15.6K) | 7.635 | 8.255
-Vàng 610 (14.6K) | 7.127 | 7.747
-Vàng 585 (14K) | 6.810 | 7.430
-Vàng 416 (10K) | 4.663 | 5.283
-Vàng 375 (9K) | 4.143 | 4.763
-Vàng 333 (8K) | 3.609 | 4.229
-Vàng nguyên liệu mua ngoài 99.99 (*) | 11.650 | 
-Vàng nguyên liệu mua ngoài 99 (*) | 11.359 | 
+Vàng miếng SJC 999.9 | 12.910 | 13.310
+Nhẫn Trơn PNJ 999.9 | 12.600 | 13.050
+Vàng Kim Bảo 999.9 | 12.600 | 13.050
+Vàng Phúc Lộc Tài 999.9 | 12.600 | 13.050
+Vàng PNJ - Phượng Hoàng | 12.600 | 13.050
+Vàng nữ trang 999.9 | 12.400 | 12.850
+Vàng nữ trang 999 | 12.387 | 12.837
+Vàng nữ trang 9920 | 12.127 | 12.747
+Vàng nữ trang 99 | 12.102 | 12.722
+Vàng 916 (22K) | 11.151 | 11.771
+Vàng 750 (18K) | 9.018 | 9.638
+Vàng 680 (16.3K) | 8.118 | 8.738
+Vàng 650 (15.6K) | 7.733 | 8.353
+Vàng 610 (14.6K) | 7.219 | 7.839
+Vàng 585 (14K) | 6.897 | 7.517
+Vàng 416 (10K) | 4.726 | 5.346
+Vàng 375 (9K) | 4.199 | 4.819
+Vàng 333 (8K) | 3.659 | 4.279
+Vàng nguyên liệu mua ngoài 99.99 (*) | 11.600 | 
+Vàng nguyên liệu mua ngoài 99 (*) | 11.310 | 
 
 === CHU TREN TRANG ===
 Câu Chuyện PNJ
@@ -36,32 +36,32 @@ Trẻ em
 Tìm kiếm nhanh
 Giá Vàng PNJ, SJC Mới Nhất Hôm Nay
 
-Cập nhật ngày: 30/12/2026 18:05:37
+Cập nhật ngày: 31/12/2026 13:48:58
 
 Khu vực
 Hồ Chí Minh
 Khu vực
 Loại vàng | ĐVT: 1.000đ/Chỉ	Giá mua	Giá bán
-Vàng miếng SJC 999.9	12.920	13.320
-Nhẫn Trơn PNJ 999.9	12.500	12.950
-Vàng Kim Bảo 999.9	12.500	12.950
-Vàng Phúc Lộc Tài 999.9	12.500	12.950
-Vàng PNJ - Phượng Hoàng	12.500	12.950
-Vàng nữ trang 999.9	12.250	12.700
-Vàng nữ trang 999	12.237	12.687
-Vàng nữ trang 9920	11.978	12.598
-Vàng nữ trang 99	11.953	12.573
-Vàng 916 (22K)	11.013	11.633
-Vàng 750 (18K)	8.905	9.525
-Vàng 680 (16.3K)	8.016	8.636
-Vàng 650 (15.6K)	7.635	8.255
-Vàng 610 (14.6K)	7.127	7.747
-Vàng 585 (14K)	6.810	7.430
-Vàng 416 (10K)	4.663	5.283
-Vàng 375 (9K)	4.143	4.763
-Vàng 333 (8K)	3.609	4.229
-Vàng nguyên liệu mua ngoài 99.99 (*)	11.650	
-Vàng nguyên liệu mua ngoài 99 (*)	11.359	
+Vàng miếng SJC 999.9	12.910	13.310
+Nhẫn Trơn PNJ 999.9	12.600	13.050
+Vàng Kim Bảo 999.9	12.600	13.050
+Vàng Phúc Lộc Tài 999.9	12.600	13.050
+Vàng PNJ - Phượng Hoàng	12.600	13.050
+Vàng nữ trang 999.9	12.400	12.850
+Vàng nữ trang 999	12.387	12.837
+Vàng nữ trang 9920	12.127	12.747
+Vàng nữ trang 99	12.102	12.722
+Vàng 916 (22K)	11.151	11.771
+Vàng 750 (18K)	9.018	9.638
+Vàng 680 (16.3K)	8.118	8.738
+Vàng 650 (15.6K)	7.733	8.353
+Vàng 610 (14.6K)	7.219	7.839
+Vàng 585 (14K)	6.897	7.517
+Vàng 416 (10K)	4.726	5.346
+Vàng 375 (9K)	4.199	4.819
+Vàng 333 (8K)	3.659	4.279
+Vàng nguyên liệu mua ngoài 99.99 (*)	11.600	
+Vàng nguyên liệu mua ngoài 99 (*)	11.310	
 (*) Áp dụng cho các trang sức ngoài PNJ. Áp dụng cho các Cửa hàng có thu mua nguyên liệu theo nhu cầu của PNJ. Giá mua vào của các tuổi vàng khác được quy đổi theo tỷ lệ từ tuổi vàng 99.99 (liên hệ tư vấn viên để được tư vấn thêm)
 © 2017 Công Ty Cổ Phần Vàng Bạc Đá Quý Phú Nhuận
 170E Phan Đăng Lưu, Phường Đức Nhuận, TP.Hồ Chí Minh
