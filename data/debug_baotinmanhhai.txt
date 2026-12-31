@@ -8,9 +8,9 @@ Vàng trang sức 24K 999 | 99.9 | 12.780 | 13.280 | +40.000 |
 Vàng nguyên liệu (999.9) | 99.99 | 11.550 | - |  | 
 Vàng nguyên liệu (999) | 99.9 | 11.500 | - |  | 
 Vàng miếng SJC (Cty CP BTMH) | 99.99 | 12.910 | 13.310 | -10.000 | 
-Ngân Gia Bảo - Tứ Quý (ĐVT: lượng) | 99.9 | 1.523 | 1.792 | +48.000 | 
-Ngân Gia Bảo - Bạc thỏi 5 lượng, 10 lượng (ĐVT: lượng) | 99.9 | 1.523 | 1.570 | +42.000 | 
-Bạc thỏi 1 kg (ĐVT: kg) | 99.9 | 40.614 | 41.867 | +1.120.000 | 
+Ngân Gia Bảo - Tứ Quý (ĐVT: lượng) | 99.9 | 1.515 | 1.782 | +38.000 | 
+Ngân Gia Bảo - Bạc thỏi 5 lượng, 10 lượng (ĐVT: lượng) | 99.9 | 1.515 | 1.562 | +34.000 | 
+Bạc thỏi 1 kg (ĐVT: kg) | 99.9 | 40.400 | 41.654 | +907.000 | 
 Bạc nguyên liệu (ĐVT: lượng) | 99.9 | 1.100 | - |  | 
 
 === CHU TREN TRANG ===
@@ -22,11 +22,11 @@ Cửa hàng
 
 Chưa có sản phẩm
 1800.2209
+Tết - Thần Tài 2027
 Bảng giá vàng/bạc
 Kim Gia Bảo Gift
 Sản phẩm tích lũy
 Trang sức
-Đầu tư tích lũy
 Tin tức & Kiến thức
 Trang chủ
 /
@@ -85,7 +85,7 @@ Vàng miếng SJC (Cty CP BTMH)
 12.910
 13.310
 -10.000
-(Cập nhật lúc 15:40 31/12/2026)
+(Cập nhật lúc 20:57 31/12/2026)
 Đơn vị tính (ĐVT): chỉ
 TRỰC TIẾP
 Giá bạc hôm nay
@@ -101,24 +101,24 @@ Biến động (VNĐ)
 Biểu đồ
 Ngân Gia Bảo - Tứ Quý (ĐVT: lượng)
 99.9
-1.523
-1.792
-+48.000
+1.515
+1.782
++38.000
 Ngân Gia Bảo - Bạc thỏi 5 lượng, 10 lượng (ĐVT: lượng)
 99.9
-1.523
-1.570
-+42.000
+1.515
+1.562
++34.000
 Bạc thỏi 1 kg (ĐVT: kg)
 99.9
-40.614
-41.867
-+1.120.000
+40.400
+41.654
++907.000
 Bạc nguyên liệu (ĐVT: lượng)
 99.9
 1.100
 -
-(Cập nhật lúc 15:10 31/12/2026)
+(Cập nhật lúc 18:00 31/12/2026)
 Tin tức thị trường vàng
 XEM TẤT CẢ
 Tin tức thị trường
