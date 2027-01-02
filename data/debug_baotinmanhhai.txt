@@ -5,8 +5,8 @@ Tiểu Kim Cát 24K | 99.99 | 1.299 | 1.339 | 0 |
 Trang sức - Nhẫn tròn BTMH | 99.99 | 12.890 | - |  | 
 Vàng trang sức 24K (999.9) | 99.99 | 12.790 | 13.290 | 0 | 
 Vàng trang sức 24K 999 | 99.9 | 12.780 | 13.280 | 0 | 
-Vàng nguyên liệu (999.9) | 99.99 | 11.670 | - |  | 
-Vàng nguyên liệu (999) | 99.9 | 11.620 | - |  | 
+Vàng nguyên liệu (999.9) | 99.99 | 11.660 | - |  | 
+Vàng nguyên liệu (999) | 99.9 | 11.610 | - |  | 
 Vàng miếng SJC (Cty CP BTMH) | 99.99 | 12.950 | 13.350 | +40.000 | 
 Ngân Gia Bảo - Tứ Quý (ĐVT: lượng) | 99.9 | 1.523 | 1.792 | 0 | 
 Ngân Gia Bảo - Bạc thỏi 5 lượng, 10 lượng (ĐVT: lượng) | 99.9 | 1.523 | 1.570 | 0 | 
@@ -74,18 +74,18 @@ Vàng trang sức 24K 999
 0
 Vàng nguyên liệu (999.9)
 99.99
-11.670
+11.660
 -
 Vàng nguyên liệu (999)
 99.9
-11.620
+11.610
 -
 Vàng miếng SJC (Cty CP BTMH)
 99.99
 12.950
 13.350
 +40.000
-(Cập nhật lúc 15:30 02/01/2027)
+(Cập nhật lúc 18:57 02/01/2027)
 Đơn vị tính (ĐVT): chỉ
 TRỰC TIẾP
 Giá bạc hôm nay
